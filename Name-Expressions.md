@@ -34,7 +34,7 @@ Otherwise, if the proper noun box **IS** checked:
 - The word "the" will not appear.
 - Capitalization of the short name and full name will be preserved.
 
-# Name Expression Usage Examples
+# Usage Examples
 
 | Full Name | Short Name | Proper Noun? | Original Text and Displayed Text |
 | --------- | ---------- | ------------ | -------------------------------- |
