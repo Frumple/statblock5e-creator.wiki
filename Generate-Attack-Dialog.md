@@ -1,5 +1,3 @@
-## Generate Attack Dialog
-
 <div align="center">
   <img src="https://github.com/Frumple/statblock5e-creator/blob/master/images/generate-attack.png" />
 </div>
