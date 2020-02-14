@@ -1,5 +1,3 @@
-# Markdown Emphasis
-
 *Available only in:*
 * *Descriptions for Special Traits, Actions, Reactions, and Legendary Actions*
 * *Custom text for Armor Class, Speed, and Senses*
