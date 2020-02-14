@@ -21,7 +21,9 @@ Alternatively, you can use `[fullname]`, which is always replaced with the creat
 
 Check the **proper noun** box if the statblock describes a unique individual or creature.
 
-If the proper noun box is **NOT** checked:
+If the proper noun box is checked, then all instances of `[name]` and `[fullname]` will be replaced normally.
+
+However, if the proper noun box is **NOT** checked:
 - The word "the" will precede all instances of `[name]` and `[fullname]`.
 - The word "The" will begin with a capital letter if `[name]` or `[fullname]` is used at the beginning of a sentence.
 - Any capitalization in the short name or full name will be removed.
@@ -34,10 +36,6 @@ If the creature's full name is "**Mind Flayer**" and it has no short name:
 | ------------- | -------------- |
 | `[name] has advantage...` | The mind flayer has advantage... |
 | `...within 30 feet of [name].` | ...within 30 feet of the mind flayer. |
-
-Otherwise, if the proper noun box **IS** checked:
-- The word "the" will not appear.
-- Capitalization of the short name and full name will be preserved.
 
 # Usage Examples
 
