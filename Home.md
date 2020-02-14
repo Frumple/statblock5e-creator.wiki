@@ -1,4 +1,4 @@
-# statblock5e-creator Documentation
+# statblock5e-creator Wiki
 
 ## Special Traits, Actions, Reactions, and Legendary Actions
 * **[Markdown Emphasis](https://github.com/Frumple/statblock5e-creator/wiki/Markdown-Emphasis)** - Make text bold and/or italic.
