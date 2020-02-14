@@ -1,5 +1,10 @@
 *Available only in descriptions for Special Traits, Actions, Reactions, and Legendary Actions.*
 
+* **[Short Name](#short-name)**
+* **[Proper Noun](#proper-noun)**
+* **[Usage Examples](#usage-examples)**
+* **[Why use Name Expressions?](#why-use-name-expressions)**
+
 In the topmost section where you specify the creature's full name, you can also optionally specify a **short name**, and indicate whether the creature's name is a **proper noun**.
 
 <div align="center">
