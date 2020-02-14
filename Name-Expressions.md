@@ -28,7 +28,7 @@ If the proper noun box is **NOT** checked:
 
 ### Non-Proper Noun Example
 
-If the creature's short name is "**Mind Flayer**":
+If the creature's full name is "**Mind Flayer** and it has no short name":
 
 | Original Text | Displayed Text |
 | ------------- | -------------- |
