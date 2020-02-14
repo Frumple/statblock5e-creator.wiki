@@ -7,4 +7,4 @@
 
 ## Dialogs
 * **Generate Spellcasting Dialog** - (coming soon)
-* **[Generate Attack Dialog](https://github.com/Frumple/statblock5e-creator/wiki/Generate-Attack-Dialog)** - Create weapon attack actions easily.
+* **[Generate Attack Dialog](https://github.com/Frumple/statblock5e-creator/wiki/Generate-Attack-Dialog)** - Easily create weapon attack actions.
