@@ -1,9 +1,5 @@
 *Available only in descriptions for Special Traits, Actions, Reactions, and Legendary Actions.*
 
-<div align="center">
-  <img src="https://github.com/Frumple/statblock5e-creator/blob/master/images/math-expression-menus.png" />
-</div>
-
 **Five different types of math expressions are supported.** This table summarizes the usage of each:
 
 | Type | Prefix | Usage | Example |
@@ -118,3 +114,11 @@ If the creature's intelligence modifier is **+4** and its proficiency bonus is *
     SDC[INT]
 
 will be calculated as **8 + 4 + 2**, totalling to a final result of **14**.
+
+# Name Expression Menus
+
+<div align="center">
+  <img src="https://github.com/Frumple/statblock5e-creator/blob/master/images/math-expression-menus.png" />
+</div>
+
+For convenience, you can add the most common math expressions to your description by hovering over the "MOD", "ATK", "DMG", or "SDC" menus to the left of the text area, and clicking the desired expression. The expression will be added to wherever your cursor is located in the text area, or if you selected some text, the expression will replace your selection.
